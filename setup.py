@@ -68,6 +68,7 @@ setup(
         'tiktoken',
         'pillow',
         'dotenv',
+        'soundfile',
     ],
     extras_require={
         # Extra dependencies for RAG:
